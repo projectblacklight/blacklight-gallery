@@ -13,6 +13,8 @@ require 'selenium-webdriver'
 Capybara.javascript_driver = :selenium_chrome_headless
 Capybara.disable_animation = true
 
+require_relative 'support/chrome_reset_without_wildcard_origin'
+
 require 'blacklight'
 require 'blacklight/gallery'
 
