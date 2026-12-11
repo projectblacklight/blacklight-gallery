@@ -16,3 +16,8 @@ services:
       - /opt/solr/conf
       - "-Xms256m"
       - "-Xmx512m"
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8983/solr/blacklight-core/admin/ping"]
+      interval: 2s
+      timeout: 5s
+      retries: 30
