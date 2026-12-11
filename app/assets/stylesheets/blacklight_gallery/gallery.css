@@ -5,6 +5,18 @@
     min-height: 250px;
   }
 
+  /* Let the card shrink to its column; a flex item otherwise won't go
+     narrower than its content */
+  .thumbnail-container {
+    min-width: 0;
+  }
+
+  /* Break long unspaced values, such as URLs, instead of letting them
+     overflow into the next card */
+  .caption {
+    overflow-wrap: anywhere;
+  }
+
   .index_title {
     font-size: 1.25rem;
   }
